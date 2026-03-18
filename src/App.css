@@ -1,0 +1,60 @@
+.app {
+  text-align: center;
+  margin-top: 40px;
+  background-color: rgb(80, 76, 75);
+}
+h1{
+    color: white;
+    font-family: 'Roboto';
+    font-size: 30px;
+}
+h3{
+    color: white;
+    font-family: 'Roboto';
+    font-size: 20px;
+
+}
+h2{
+    color: white;
+    font-family: 'Roboto';
+    font-size: 20px;
+
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  background-color: brown;
+  color: white;
+  font-family: 'Roboto';
+}
+
+.available {
+  background-color: pink;
+  color:black
+}
+
+.booked {
+  background-color: rgb(128, 128, 128);
+  color:black
+}
+
+.reset {
+  margin-top: 20px;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+}
+.selected {
+  background-color: green;
+  color: white;
+}
